@@ -50,7 +50,7 @@ Syntax is the following:
 
 ### Debug
 
-Get information about the debug state. There are two parameters, IsInDebugMode and IsDebuggerAttached.
+Get information about the debug state. There are two parameters, IsInDebugMode and IsDebuggerAttached. (These can be prefaced by *!* to get inverted results.)
 
 Syntax is the following:
 
