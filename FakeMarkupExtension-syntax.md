@@ -67,3 +67,15 @@ This provider will simply return *null* for any request / tokens.
 Syntax is the following:
 
 `{CustomResource Null}`
+
+### ResourceLoader
+
+Load any resource anywhere in XAML code.
+
+Syntax is the following:
+
+`{CustomResource ResourceLoader $TestResource}`
+
+If you want to specify the assembly:
+
+`{CustomResource ResourceLoader $TestResource $Assembly}`
