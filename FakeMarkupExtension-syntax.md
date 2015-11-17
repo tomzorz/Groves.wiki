@@ -3,6 +3,8 @@
 1. Initialize it in App constructor
 2. Use anywhere "{CustomResource ProviderId $Token1 $Token2 ... $TokenN}"
 
+Easiest way to understand it is to check out the demo project included :)
+
 ## Invalid characters
 
 * equals sign
@@ -56,11 +58,11 @@ Syntax is the following:
 
 `{CustomResource Debug $IsInDebugMode}`
 
-The provider will automatically convert the results from the default bool to *Visibility* and *string*.
+The provider will automatically convert the results from the default *bool* to *Visibility* and *string*.
 
 ### Null
 
-This provider will simply return null for any request / tokens.
+This provider will simply return *null* for any request / tokens.
 
 Syntax is the following:
 
