@@ -1,3 +1,3 @@
-# 1.0 beta
+## 1.0 beta
 
 First NuGet release.
